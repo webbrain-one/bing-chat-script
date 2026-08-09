@@ -1,3 +1,6 @@
+
+</think>
+
 # New Bing Chat Helper
 
 [README](README.md) | [中文文档](README_zh.md)
@@ -18,7 +21,7 @@ brew install mkcert
 mkcert -install
 mkcert localhost.bing.com
 
-echo '127.0.0.1 localhost.bing.com' >> /etc/hosts
+echo '127.0.0.1 localhost.bing.com' | sudo tee -a /etc/hosts
 
 npm install
 npm run dev
